@@ -384,12 +384,6 @@ UNESCO. (2023). *Guidance for generative AI in education and research*. https://
 
 
 
-**Elineth Caisamo - Iris Rodriguez
-**Universidad Tecnológica OTEIMA| 2026**
-
-
-
-
 **Universidad Tecnológica OTEIMA**
 **Elineth Caisamo - Iris Rodriguez | 2026**
 *Innovación tecnológica al servicio de una educación inclusiva, segura y de calidad.*
