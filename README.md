@@ -1,9 +1,9 @@
 # Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 
-**Grupo:Elineth Caisamo - Iris Rodriguez
-**Asignatura:Diseño de Recursos Multimedia
-**Institución:** Universidad Tecnológica OTEIMA  
-**Fecha: Diciembre, 2026
+Grupo:Elineth Caisamo - Iris Rodriguez
+Asignatura:Diseño de Recursos Multimedia
+Institución:** Universidad Tecnológica OTEIMA  
+Fecha: Diciembre, 2026
 
 ---
 
