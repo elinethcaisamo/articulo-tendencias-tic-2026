@@ -383,8 +383,10 @@ Selwyn, N. (2019). *Should robots replace teachers? AI and the future of educati
 UNESCO. (2023). *Guidance for generative AI in education and research*. https://unesdoc.unesco.org/ark:/48223/pf0000386693
 
 
-**Universidad Tecnológica OTEIMA**
-**Elineth Caisamo - Iris Rodriguez | 2026**
+
+**Elineth Caisamo - Iris Rodriguez
+**Universidad Tecnológica OTEIMA| 2026**
+
 
 
 
