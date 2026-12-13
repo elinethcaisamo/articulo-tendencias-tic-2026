@@ -353,20 +353,36 @@ En Panamá, la Ley 81 de 2019 sobre Protección de Datos Personales constituye u
 
 ## 4. Conclusiones y Prospectiva
 
-1. **Centralidad pedagógica sobre el instrumentalismo tecnológico:** El éxito de la transformación digital universitaria reside en los fundamentos didácticos y en el diseño de experiencias de aprendizaje auténticas; la herramienta tecnológica debe supeditarse a los objetivos formativos y no a la inversa.
-2. **Formación integral en ciudadanía y ética algorítmica:** La integración de sistemas avanzados de automatización e inteligencia artificial requiere que la academia forme profesionales con pensamiento crítico riguroso, capaces de auditar contenidos, detectar sesgos y resguardar la privacidad de los usuarios.
-3. **Sostenibilidad, accesibilidad y democratización del conocimiento:** Es prioritario que las instituciones fomenten el uso de tecnologías de código abierto y modelos híbridos flexibles para garantizar que los avances digitales no amplíen las disparidades educativas preexistentes, sino que actúen como motores de inclusión social y equidad formativa.
+1. Las nuevas tendencias TIC representan una oportunidad para transformar los procesos educativos mediante experiencias de aprendizaje más dinámicas, personalizadas, colaborativas y significativas.
+
+2. La inteligencia artificial, el aprendizaje inmersivo, el microaprendizaje y la computación en la nube permiten desarrollar nuevas competencias, siempre que su implementación responda a objetivos pedagógicos claramente establecidos.
+
+3. La ciberseguridad y la ética digital constituyen elementos fundamentales para garantizar la protección de la información, la privacidad de los usuarios y el uso responsable de las tecnologías emergentes.
+
+4. En Panamá, resulta necesario fortalecer la infraestructura tecnológica, la conectividad y la capacitación docente, especialmente en las comunidades rurales y comarcales, con el propósito de reducir la brecha digital y garantizar una educación inclusiva.
+
+5. El futuro de la educación estará orientado hacia ecosistemas digitales más integrados, flexibles y personalizados. Sin embargo, el papel del docente continuará siendo esencial para orientar, acompañar y promover el pensamiento crítico de los estudiantes.
+
+En definitiva, la verdadera transformación digital educativa no depende únicamente de la incorporación de herramientas tecnológicas, sino de la capacidad de utilizarlas de manera estratégica, ética, inclusiva y responsable para mejorar la calidad del aprendizaje y contribuir al desarrollo de la sociedad.
 
 ---
 
 ## 5. Referencias Bibliográficas
 
-Comisión Europea. (2022). *Marco europeo para la competencia digital de los educadores: DigCompEdu*. Oficina de Publicaciones de la Unión Europea. https://doi.org/10.2760/159770
-
 Mayer, R. E. (2021). *Multimedia learning* (3.ª ed.). Cambridge University Press. https://doi.org/10.1017/9781316986837
 
-OCDE. (2023). *Innovating education and educating for innovation: The power of digital technologies and skills*. OECD Publishing. https://doi.org/10.1787/9789264265097-en
+Organisation for Economic Co-operation and Development. (2016). *Innovating education and educating for innovation: The power of digital technologies and skills*. OECD Publishing. https://doi.org/10.1787/9789264265097-en
 
-Selwyn, N. (2020). *Should robots replace teachers? AI and the future of education*. Polity Press.
+República de Panamá. (2019). *Ley 81 de 26 de marzo de 2019, sobre protección de datos personales*. Gaceta Oficial Digital, 28743-A. https://www.gacetaoficial.gob.pa/
 
-UNESCO. (2023). *Guidance for generative AI in education and research*. UNESCO Publishing. https://unesdoc.unesco.org/ark:/48223/pf0000386693
+Redecker, C. (2017). *European framework for the digital competence of educators: DigCompEdu*. Publications Office of the European Union. https://doi.org/10.2760/159770
+
+Selwyn, N. (2019). *Should robots replace teachers? AI and the future of education*. Polity Press.
+
+UNESCO. (2023). *Guidance for generative AI in education and research*. https://unesdoc.unesco.org/ark:/48223/pf0000386693
+
+
+
+**Universidad Tecnológica OTEIMA**
+**Elineth Caisamo - Iris Rodriguez | 2026**
+*Innovación tecnológica al servicio de una educación inclusiva, segura y de calidad.*
