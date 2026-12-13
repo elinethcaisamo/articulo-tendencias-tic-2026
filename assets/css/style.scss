@@ -1,0 +1,12 @@
+---
+---
+@import "{{ site.theme }}";
+.markdown-body h1, .markdown-body h2, main h1, main h2, h1, h2 { color: #163B65; }
+h3, h4, h5 { color: #0891B2; }
+table { border-collapse: collapse; width: 100%; margin: 1.2rem 0; }
+table th { background: #2563EB !important; color: #FFFFFF !important; text-align: left; }
+table td, table th { padding: 12px; border: 1px solid #CBD5E1; }
+table tbody tr:nth-child(odd) { background: #FFFFFF; color: #172554; }
+table tbody tr:nth-child(even) { background: #EFF6FF; color: #172554; }
+table td a { color: #1D4ED8; }
+blockquote { border-left: 4px solid #0891B2; padding-left: 1rem; }
