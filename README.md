@@ -1,7 +1,7 @@
-# Transformación Educativa Mediante Ecosistemas Digitales: Un Análisis Crítico de las Nuevas Tendencias TIC
+# Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 
 **Grupo:Elineth Caisamo - Iris Rodriguez
-**Asignatura:Diseño de Recursos Multimedia | Briseida Cruz G10
+**Asignatura:Diseño de Recursos Multimedia
 **Institución:** Universidad Tecnológica OTEIMA  
 **Fecha: Diciembre, 2026
 
@@ -9,10 +9,14 @@
 
 ## 1. Resumen (Abstract)
 
-El presente artículo examina la integración contemporánea de las Tecnologías de la Información y la Comunicación (TIC) dentro del ámbito educativo superior, haciendo foco en los desafíos y oportunidades que caracterizan a los ecosistemas digitales. Se analiza cómo la convergencia de modelos algorítmicos avanzados, plataformas inmersivas y metodologías ágiles de aprendizaje transforman el rol docente y promueven una participación estudiantil más autónoma. A través de una revisión conceptual y comparativa, se concluye que la efectividad pedagógica de las herramientas digitales no radica en su sofisticación técnica, sino en su alineación con metas formativas claras, éticas y equitativas.
+El presente artículo analiza las nuevas tendencias de las Tecnologías de la Información y la Comunicación (TIC) y su impacto en la educación y la sociedad digital. La transformación tecnológica ha generado cambios significativos en los procesos de enseñanza y aprendizaje, permitiendo la implementación de metodologías más dinámicas, colaborativas, personalizadas e innovadoras.
 
-**Palabras clave:** Educación superior, tecnologías emergentes, inteligencia artificial, alfabetización digital, pedagogía activa.
+Se abordan cinco tendencias fundamentales: la inteligencia artificial generativa, el aprendizaje inmersivo, el microaprendizaje, la computación en la nube y la ciberseguridad educativa. Asimismo, se analizan sus aplicaciones prácticas, beneficios, desafíos y consideraciones éticas, tomando en cuenta la realidad educativa de Panamá.
 
+Se concluye que la incorporación de estas tecnologías debe estar acompañada de estrategias pedagógicas, capacitación docente, accesibilidad tecnológica y principios éticos que garanticen una educación inclusiva, segura y de calidad.
+
+
+**Palabras clave:TIC, transformación digital, inteligencia artificial, innovación educativa, ciudadanía digital, ciberseguridad.
 ---
 
 ## 2. Introducción y Contextualización
