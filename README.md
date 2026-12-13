@@ -4,7 +4,7 @@ Grupo:Elineth Caisamo - Iris Rodriguez
 
 Asignatura:Diseño de Recursos Multimedia
 
-Institución:** Universidad Tecnológica OTEIMA  
+Institución: Universidad Tecnológica OTEIMA  
 
 Fecha: Diciembre, 2026
 
@@ -21,8 +21,8 @@ Estudiantes: Asumen un rol activo enfocado en el pensamiento crítico, la creati
 Sin embargo, esta transformación exige más que solo adquirir dispositivos; requiere renovar estrategias pedagógicas, fomentar el uso responsable y asegurar la equidad. En Panamá, el principal obstáculo para lograrlo es superar la brecha digital (falta de conectividad y equipos) que afecta a las zonas rurales y comarcales frente a las urbanas.
 
 
+**Palabras clave: Ecosistemas digitales educativos, Tecnologías emergentes, Competencias digitales, Aprendizaje adaptativo, - Aprendizaje inmersivo, Ética digital
 
-**Palabras clave: innovación educativa, ciudadanía digital, ciberseguridad,TIC, transformación digital, inteligencia artificial, innovación educativa, ciudadanía digital, ciberseguridad.
 ---
 
 ## 2. Introducción y Contextualización
