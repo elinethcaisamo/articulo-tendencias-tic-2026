@@ -12,19 +12,17 @@ Fecha: Diciembre, 2026
 
 ## 1. Resumen (Abstract)
 
-Las Tecnologías de la Información y la Comunicación han transformado significativamente la manera en que las personas estudian, trabajan, se comunican y acceden al conocimiento. En el ámbito educativo, estas herramientas han permitido superar las limitaciones de los métodos tradicionales, facilitando nuevas experiencias de aprendizaje mediante plataformas digitales, recursos multimedia y espacios virtuales de colaboración.
+Las Tecnologías de la Información y la Comunicación (TIC) han revolucionado la educación, desplazando los métodos tradicionales mediante entornos digitales y multimedia. En el contexto de 2026, impulsado por tecnologías como la inteligencia artificial, la automatización, la realidad virtual y la nube, los roles en el aula se transforman:
 
-En el contexto de 2026, la educación enfrenta el desafío de adaptarse a una sociedad cada vez más digitalizada, donde la inteligencia artificial, la automatización, la realidad virtual y la computación en la nube adquieren una mayor relevancia.
+Docentes: Pasan de ser meros transmisores de información a facilitadores y diseñadores de aprendizaje.
 
-El docente deja de ser únicamente un transmisor de conocimientos para convertirse en un facilitador, orientador y diseñador de experiencias educativas. Por su parte, el estudiante asume un papel más activo, desarrollando competencias relacionadas con la investigación, la creatividad, la resolución de problemas y el pensamiento crítico.
+Estudiantes: Asumen un rol activo enfocado en el pensamiento crítico, la creatividad y la resolución de problemas.
 
-Sin embargo, la transformación digital no consiste solamente en incorporar dispositivos tecnológicos en las aulas. También implica modificar las estrategias pedagógicas, garantizar el acceso equitativo a los recursos digitales y promover el uso responsable de la tecnología.
-
-En Panamá, uno de los principales desafíos es la brecha digital existente entre las zonas urbanas, rurales y comarcales, donde las limitaciones de conectividad y disponibilidad de equipos tecnológicos pueden dificultar la implementación de estas tendencias.
+Sin embargo, esta transformación exige más que solo adquirir dispositivos; requiere renovar estrategias pedagógicas, fomentar el uso responsable y asegurar la equidad. En Panamá, el principal obstáculo para lograrlo es superar la brecha digital (falta de conectividad y equipos) que afecta a las zonas rurales y comarcales frente a las urbanas.
 
 
 
-**Palabras clave:TIC, transformación digital, inteligencia artificial, innovación educativa, ciudadanía digital, ciberseguridad.
+**Palabras clave: innovación educativa, ciudadanía digital, ciberseguridad,TIC, transformación digital, inteligencia artificial, innovación educativa, ciudadanía digital, ciberseguridad.
 ---
 
 ## 2. Introducción y Contextualización
