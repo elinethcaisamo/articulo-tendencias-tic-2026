@@ -1,6 +1,6 @@
 # 🌐 Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 
-👥 **Grupo:** Elineth Caisamo - Iris Rodriguez
+👥 **Grupo:**  ELINETH CAISAMO | IRIS RODRIGUEZ  |   LUIS RODRIGUEZ 
 
 📚 **Asignatura:** Diseño de Recursos Multimedia | Briseida Cruz G10
 
